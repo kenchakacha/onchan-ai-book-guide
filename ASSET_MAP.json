@@ -1,0 +1,114 @@
+{
+  "four_panel_01.png": {
+    "width": 1122,
+    "height": 1402,
+    "mode": "RGB",
+    "sha256": "af2cca110939dd6fa66dc317cdbe54b0f4ca560b98ddfbaa404f26cb1b672753",
+    "usage": "4コマ1"
+  },
+  "four_panel_02.png": {
+    "width": 1024,
+    "height": 1536,
+    "mode": "RGB",
+    "sha256": "19227241181794a23b3d381ff6ec0cc2b66ae13be1ae49e56e9ddd305d747751",
+    "usage": "4コマ2"
+  },
+  "four_panel_03.png": {
+    "width": 1086,
+    "height": 1448,
+    "mode": "RGB",
+    "sha256": "8b3b98ab58ee6e7f2739e1f82bd299943f782dce5553280165c70486e05437b2",
+    "usage": "4コマ3"
+  },
+  "four_panel_04.png": {
+    "width": 1122,
+    "height": 1402,
+    "mode": "RGB",
+    "sha256": "31cdf4b60661d3e4d17597ca4dc11663af14cbffb684c2bf9aedc79a9ac34202",
+    "usage": "4コマ4"
+  },
+  "onchan_hero_approved.png": {
+    "width": 1448,
+    "height": 1086,
+    "mode": "RGB",
+    "sha256": "e5749c279ed67c103c6c84b38a8cbc80170e0055180352beb255b70c0965824b",
+    "usage": "TOP Hero（承認済み完成合成画像。改変禁止）"
+  },
+  "onchan_illustration_base_approved.png": {
+    "width": 2000,
+    "height": 2000,
+    "mode": "RGBA",
+    "sha256": "f4b7e59fd841ad21563e67e3f87ff838409464665376ca7d7f2bb43e0cbecb63",
+    "usage": "基準おんちゃん"
+  },
+  "short_comic_page_01.png": {
+    "width": 1080,
+    "height": 2123,
+    "mode": "RGB",
+    "sha256": "d4e61d3d20420abe6c19abb0ad649b1695c8e91992278aaf495917e34ab255f4",
+    "usage": "短編漫画1ページ目"
+  },
+  "short_comic_page_02.png": {
+    "width": 1080,
+    "height": 1865,
+    "mode": "RGB",
+    "sha256": "57005f7be9a6bd02e4dedf8c21fb4cb114b59818005b5a1d630c5880fce48959",
+    "usage": "短編漫画2ページ目"
+  },
+  "short_comic_page_03.png": {
+    "width": 1080,
+    "height": 2933,
+    "mode": "RGB",
+    "sha256": "cab04a5de4fe47fbcee6a97215858693240107d49d37634b05488bbc72c6d0ce",
+    "usage": "短編漫画3ページ目"
+  },
+  "short_comic_page_04.png": {
+    "width": 1080,
+    "height": 3135,
+    "mode": "RGB",
+    "sha256": "6803d9ac41a812097ef9d8aadcd4fab36f9c0b1c001413e16e2be85f4ed7bbf0",
+    "usage": "短編漫画4ページ目"
+  },
+  "short_comic_page_05.png": {
+    "width": 1080,
+    "height": 2408,
+    "mode": "RGB",
+    "sha256": "314ce6a97721272322b883a13b88c3bc9ef68eb70c17d650278fe378684d7987",
+    "usage": "短編漫画5ページ目"
+  },
+  "short_comic_page_06.png": {
+    "width": 1080,
+    "height": 2693,
+    "mode": "RGB",
+    "sha256": "e075846d85c7cff6a93ff00c7361533aa0681d7a227d960667b34f928378ad13",
+    "usage": "短編漫画6ページ目"
+  },
+  "short_comic_page_07.png": {
+    "width": 1080,
+    "height": 2315,
+    "mode": "RGB",
+    "sha256": "e99245e0ffd62de5ed0e0941060b9d8fc6f2c867974dd10509632b2f3f98a614",
+    "usage": "短編漫画7ページ目"
+  },
+  "short_comic_page_08.png": {
+    "width": 1080,
+    "height": 1450,
+    "mode": "RGB",
+    "sha256": "65df5d31ee664dabb3ef38dcc86f574e87fe6736a515e443578904d40d1ebe26",
+    "usage": "短編漫画8ページ目"
+  },
+  "storybook_cover_visual.png": {
+    "width": 1024,
+    "height": 1536,
+    "mode": "RGB",
+    "sha256": "bf2464ad5b5e83d3a2cca766ebeffd3839370fc015964c6b7c42c7ab1072c9b2",
+    "usage": "絵本完成例・表紙"
+  },
+  "storybook_spread_visual.png": {
+    "width": 1536,
+    "height": 1024,
+    "mode": "RGB",
+    "sha256": "5c51dc5e85f0531a60eed76698094af06224018f77196479440b743f0c6a4bc5",
+    "usage": "絵本完成例・代表見開き"
+  }
+}

@@ -1,0 +1,162 @@
+[
+  {
+    "name": "four_panel_01.png",
+    "quality": 95,
+    "png_bytes": 2688567,
+    "webp_bytes": 527300,
+    "width": 1122,
+    "height": 1402,
+    "png_sha256": "af2cca110939dd6fa66dc317cdbe54b0f4ca560b98ddfbaa404f26cb1b672753",
+    "webp_sha256": "4938a4d3b4ba642a6da6ef6cd57ace953133cc01bd82442d1b44e43f56671b08"
+  },
+  {
+    "name": "four_panel_02.png",
+    "quality": 95,
+    "png_bytes": 2471241,
+    "webp_bytes": 428090,
+    "width": 1024,
+    "height": 1536,
+    "png_sha256": "19227241181794a23b3d381ff6ec0cc2b66ae13be1ae49e56e9ddd305d747751",
+    "webp_sha256": "89261675a499e1d3fca80bb3ec2adfe1ccaf94aecbfdc57aaf339b1c86b69cf0"
+  },
+  {
+    "name": "four_panel_03.png",
+    "quality": 95,
+    "png_bytes": 2448993,
+    "webp_bytes": 438028,
+    "width": 1086,
+    "height": 1448,
+    "png_sha256": "8b3b98ab58ee6e7f2739e1f82bd299943f782dce5553280165c70486e05437b2",
+    "webp_sha256": "3c40169d0f42b8919b2e1f48797f6e893198141a7331916487327d6c28195efb"
+  },
+  {
+    "name": "four_panel_04.png",
+    "quality": 95,
+    "png_bytes": 2547850,
+    "webp_bytes": 463612,
+    "width": 1122,
+    "height": 1402,
+    "png_sha256": "31cdf4b60661d3e4d17597ca4dc11663af14cbffb684c2bf9aedc79a9ac34202",
+    "webp_sha256": "a68986146bc036b53323c53bac19120e7cebc50af02fdb9833dfe093f6b35c5c"
+  },
+  {
+    "name": "onchan_hero_approved.png",
+    "quality": 95,
+    "png_bytes": 2124735,
+    "webp_bytes": 358086,
+    "width": 1448,
+    "height": 1086,
+    "png_sha256": "e5749c279ed67c103c6c84b38a8cbc80170e0055180352beb255b70c0965824b",
+    "webp_sha256": "b08d2dc9f0fe238f323548d950ac061c4b9f5c54b0a9b31da7b5100028e7a0c2"
+  },
+  {
+    "name": "onchan_illustration_base_approved.png",
+    "quality": 95,
+    "png_bytes": 3713728,
+    "webp_bytes": 550564,
+    "width": 2000,
+    "height": 2000,
+    "png_sha256": "f4b7e59fd841ad21563e67e3f87ff838409464665376ca7d7f2bb43e0cbecb63",
+    "webp_sha256": "3618ba7d9d34b6808e2c437fb1e203eb56d68d4e5d7547be2d81d363c6a4ea31"
+  },
+  {
+    "name": "short_comic_page_01.png",
+    "quality": 95,
+    "png_bytes": 3465122,
+    "webp_bytes": 660840,
+    "width": 1080,
+    "height": 2123,
+    "png_sha256": "d4e61d3d20420abe6c19abb0ad649b1695c8e91992278aaf495917e34ab255f4",
+    "webp_sha256": "f97a4b5f1a23994d68ffccf942b5ffdcca8ee2a4218bad2f1c74b6384b1f0c7c"
+  },
+  {
+    "name": "short_comic_page_02.png",
+    "quality": 95,
+    "png_bytes": 1639806,
+    "webp_bytes": 295556,
+    "width": 1080,
+    "height": 1865,
+    "png_sha256": "57005f7be9a6bd02e4dedf8c21fb4cb114b59818005b5a1d630c5880fce48959",
+    "webp_sha256": "ede7374322aa501309836b6fd7701e774ecbabe1c9a855e801cea1b17850bd89"
+  },
+  {
+    "name": "short_comic_page_03.png",
+    "quality": 95,
+    "png_bytes": 3759343,
+    "webp_bytes": 661730,
+    "width": 1080,
+    "height": 2933,
+    "png_sha256": "cab04a5de4fe47fbcee6a97215858693240107d49d37634b05488bbc72c6d0ce",
+    "webp_sha256": "26932cd2f2e5e73ddaa78c111631894005c6046cfc1992ed420aeea8398b2494"
+  },
+  {
+    "name": "short_comic_page_04.png",
+    "quality": 95,
+    "png_bytes": 2739966,
+    "webp_bytes": 467342,
+    "width": 1080,
+    "height": 3135,
+    "png_sha256": "6803d9ac41a812097ef9d8aadcd4fab36f9c0b1c001413e16e2be85f4ed7bbf0",
+    "webp_sha256": "cfdf8df20b41947f81ae5e64630a1c2aa5bf0470d5b08dfaf58485bacf4877cf"
+  },
+  {
+    "name": "short_comic_page_05.png",
+    "quality": 95,
+    "png_bytes": 3046249,
+    "webp_bytes": 534254,
+    "width": 1080,
+    "height": 2408,
+    "png_sha256": "314ce6a97721272322b883a13b88c3bc9ef68eb70c17d650278fe378684d7987",
+    "webp_sha256": "586177069469ca3978f0319bc08d9dbfd6399a2dcd3513c2338e0bce3f4f5923"
+  },
+  {
+    "name": "short_comic_page_06.png",
+    "quality": 95,
+    "png_bytes": 3481012,
+    "webp_bytes": 660466,
+    "width": 1080,
+    "height": 2693,
+    "png_sha256": "e075846d85c7cff6a93ff00c7361533aa0681d7a227d960667b34f928378ad13",
+    "webp_sha256": "a7bfbb7cf3fa6a36d8afc5f24de833aa02797aee9e57f8c01c88f7fcf824092d"
+  },
+  {
+    "name": "short_comic_page_07.png",
+    "quality": 95,
+    "png_bytes": 2641558,
+    "webp_bytes": 529722,
+    "width": 1080,
+    "height": 2315,
+    "png_sha256": "e99245e0ffd62de5ed0e0941060b9d8fc6f2c867974dd10509632b2f3f98a614",
+    "webp_sha256": "8cff841d0945d6d68fccdbeaf811529f2b6d003a963c8883747724801ad19f30"
+  },
+  {
+    "name": "short_comic_page_08.png",
+    "quality": 95,
+    "png_bytes": 649209,
+    "webp_bytes": 146544,
+    "width": 1080,
+    "height": 1450,
+    "png_sha256": "65df5d31ee664dabb3ef38dcc86f574e87fe6736a515e443578904d40d1ebe26",
+    "webp_sha256": "26ae61a5e20d996095c27a40f1b6f7e037db96a8f29401d84660c0aac5a82827"
+  },
+  {
+    "name": "storybook_cover_visual.png",
+    "quality": 95,
+    "png_bytes": 3032576,
+    "webp_bytes": 675066,
+    "width": 1024,
+    "height": 1536,
+    "png_sha256": "bf2464ad5b5e83d3a2cca766ebeffd3839370fc015964c6b7c42c7ab1072c9b2",
+    "webp_sha256": "7feead7cd354e4105207265bb4a3b379104583b2aeb901b7db80fa99b413c1d8"
+  },
+  {
+    "name": "storybook_spread_visual.png",
+    "quality": 95,
+    "png_bytes": 2540397,
+    "webp_bytes": 481772,
+    "width": 1536,
+    "height": 1024,
+    "png_sha256": "5c51dc5e85f0531a60eed76698094af06224018f77196479440b743f0c6a4bc5",
+    "webp_sha256": "f2a411688b025297b5bae14d45b041ea0408c1314e7d6bd47dc96935f1ed6e45"
+  }
+]

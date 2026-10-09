@@ -1,0 +1,765 @@
+{
+  "status": "PASS",
+  "existing_checks": 99,
+  "extra_checks": 48,
+  "quality": 95,
+  "results": [
+    "旧完成ZIPのSHA-256保持",
+    "元PNG SHA-256保持: four_panel_01.png",
+    "元PNG SHA-256保持: four_panel_02.png",
+    "元PNG SHA-256保持: four_panel_03.png",
+    "元PNG SHA-256保持: four_panel_04.png",
+    "元PNG SHA-256保持: onchan_hero_approved.png",
+    "元PNG SHA-256保持: onchan_illustration_base_approved.png",
+    "元PNG SHA-256保持: short_comic_page_01.png",
+    "元PNG SHA-256保持: short_comic_page_02.png",
+    "元PNG SHA-256保持: short_comic_page_03.png",
+    "元PNG SHA-256保持: short_comic_page_04.png",
+    "元PNG SHA-256保持: short_comic_page_05.png",
+    "元PNG SHA-256保持: short_comic_page_06.png",
+    "元PNG SHA-256保持: short_comic_page_07.png",
+    "元PNG SHA-256保持: short_comic_page_08.png",
+    "元PNG SHA-256保持: storybook_cover_visual.png",
+    "元PNG SHA-256保持: storybook_spread_visual.png",
+    "styles.css 完全不変",
+    "app.js 完全不変",
+    "HTML変更はpicture・WebP preloadのみ",
+    "1440px png 画像欠けなし",
+    "1440px webp 画像欠けなし",
+    "1440px 全画像の実読込はWebP",
+    "1440px 元PNGの二重読込なし",
+    "1440px TOP preload WebP",
+    "1440px lazy属性維持",
+    "1440px 20画像にPNGフォールバック",
+    "1440px 初期レイアウト・色・文字サイズ完全一致",
+    "1440px 全8ページ展開後レイアウト完全一致",
+    "1440px initial 実読込対象一致",
+    "1440px reading 実読込対象一致",
+    "1440px full 実読込対象一致",
+    "390px png 画像欠けなし",
+    "390px webp 画像欠けなし",
+    "390px 全画像の実読込はWebP",
+    "390px 元PNGの二重読込なし",
+    "390px TOP preload WebP",
+    "390px lazy属性維持",
+    "390px 20画像にPNGフォールバック",
+    "390px 初期レイアウト・色・文字サイズ完全一致",
+    "390px 全8ページ展開後レイアウト完全一致",
+    "390px initial 実読込対象一致",
+    "390px reading 実読込対象一致",
+    "390px full 実読込対象一致",
+    "WebP非対応時に全画像PNGフォールバック",
+    "WebP非対応時にWebP preloadを取得しない",
+    "実行時エラーなし",
+    "既存99項目すべてPASS"
+  ],
+  "measurements": [
+    {
+      "width": 1440,
+      "phase": "initial",
+      "images": 5,
+      "png_bytes": 12857516,
+      "webp_bytes": 2470314,
+      "png_resources": [
+        {
+          "name": "onchan_hero_approved.png",
+          "bytes": 2124735,
+          "transferBytes": 2125035
+        },
+        {
+          "name": "storybook_cover_visual.png",
+          "bytes": 3032576,
+          "transferBytes": 3032876
+        },
+        {
+          "name": "storybook_spread_visual.png",
+          "bytes": 2540397,
+          "transferBytes": 2540697
+        },
+        {
+          "name": "four_panel_01.png",
+          "bytes": 2688567,
+          "transferBytes": 2688867
+        },
+        {
+          "name": "four_panel_02.png",
+          "bytes": 2471241,
+          "transferBytes": 2471541
+        }
+      ],
+      "webp_resources": [
+        {
+          "name": "onchan_hero_approved.webp",
+          "bytes": 358086,
+          "transferBytes": 358386
+        },
+        {
+          "name": "storybook_cover_visual.webp",
+          "bytes": 675066,
+          "transferBytes": 675366
+        },
+        {
+          "name": "storybook_spread_visual.webp",
+          "bytes": 481772,
+          "transferBytes": 482072
+        },
+        {
+          "name": "four_panel_01.webp",
+          "bytes": 527300,
+          "transferBytes": 527600
+        },
+        {
+          "name": "four_panel_02.webp",
+          "bytes": 428090,
+          "transferBytes": 428390
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "phase": "reading",
+      "images": 12,
+      "png_bytes": 32922773,
+      "webp_bytes": 6052098,
+      "png_resources": [
+        {
+          "name": "onchan_hero_approved.png",
+          "bytes": 2124735,
+          "transferBytes": 2125035
+        },
+        {
+          "name": "storybook_cover_visual.png",
+          "bytes": 3032576,
+          "transferBytes": 3032876
+        },
+        {
+          "name": "storybook_spread_visual.png",
+          "bytes": 2540397,
+          "transferBytes": 2540697
+        },
+        {
+          "name": "four_panel_01.png",
+          "bytes": 2688567,
+          "transferBytes": 2688867
+        },
+        {
+          "name": "four_panel_02.png",
+          "bytes": 2471241,
+          "transferBytes": 2471541
+        },
+        {
+          "name": "four_panel_03.png",
+          "bytes": 2448993,
+          "transferBytes": 2449293
+        },
+        {
+          "name": "four_panel_04.png",
+          "bytes": 2547850,
+          "transferBytes": 2548150
+        },
+        {
+          "name": "short_comic_page_01.png",
+          "bytes": 3465122,
+          "transferBytes": 3465422
+        },
+        {
+          "name": "short_comic_page_08.png",
+          "bytes": 649209,
+          "transferBytes": 649509
+        },
+        {
+          "name": "short_comic_page_06.png",
+          "bytes": 3481012,
+          "transferBytes": 3481312
+        },
+        {
+          "name": "short_comic_page_03.png",
+          "bytes": 3759343,
+          "transferBytes": 3759643
+        },
+        {
+          "name": "onchan_illustration_base_approved.png",
+          "bytes": 3713728,
+          "transferBytes": 3714028
+        }
+      ],
+      "webp_resources": [
+        {
+          "name": "onchan_hero_approved.webp",
+          "bytes": 358086,
+          "transferBytes": 358386
+        },
+        {
+          "name": "storybook_cover_visual.webp",
+          "bytes": 675066,
+          "transferBytes": 675366
+        },
+        {
+          "name": "storybook_spread_visual.webp",
+          "bytes": 481772,
+          "transferBytes": 482072
+        },
+        {
+          "name": "four_panel_01.webp",
+          "bytes": 527300,
+          "transferBytes": 527600
+        },
+        {
+          "name": "four_panel_02.webp",
+          "bytes": 428090,
+          "transferBytes": 428390
+        },
+        {
+          "name": "four_panel_03.webp",
+          "bytes": 438028,
+          "transferBytes": 438328
+        },
+        {
+          "name": "four_panel_04.webp",
+          "bytes": 463612,
+          "transferBytes": 463912
+        },
+        {
+          "name": "short_comic_page_01.webp",
+          "bytes": 660840,
+          "transferBytes": 661140
+        },
+        {
+          "name": "short_comic_page_03.webp",
+          "bytes": 661730,
+          "transferBytes": 662030
+        },
+        {
+          "name": "short_comic_page_06.webp",
+          "bytes": 660466,
+          "transferBytes": 660766
+        },
+        {
+          "name": "short_comic_page_08.webp",
+          "bytes": 146544,
+          "transferBytes": 146844
+        },
+        {
+          "name": "onchan_illustration_base_approved.webp",
+          "bytes": 550564,
+          "transferBytes": 550864
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "phase": "full",
+      "images": 16,
+      "png_bytes": 42990352,
+      "webp_bytes": 7878972,
+      "png_resources": [
+        {
+          "name": "onchan_hero_approved.png",
+          "bytes": 2124735,
+          "transferBytes": 2125035
+        },
+        {
+          "name": "storybook_cover_visual.png",
+          "bytes": 3032576,
+          "transferBytes": 3032876
+        },
+        {
+          "name": "storybook_spread_visual.png",
+          "bytes": 2540397,
+          "transferBytes": 2540697
+        },
+        {
+          "name": "four_panel_01.png",
+          "bytes": 2688567,
+          "transferBytes": 2688867
+        },
+        {
+          "name": "four_panel_02.png",
+          "bytes": 2471241,
+          "transferBytes": 2471541
+        },
+        {
+          "name": "four_panel_03.png",
+          "bytes": 2448993,
+          "transferBytes": 2449293
+        },
+        {
+          "name": "four_panel_04.png",
+          "bytes": 2547850,
+          "transferBytes": 2548150
+        },
+        {
+          "name": "short_comic_page_01.png",
+          "bytes": 3465122,
+          "transferBytes": 3465422
+        },
+        {
+          "name": "short_comic_page_08.png",
+          "bytes": 649209,
+          "transferBytes": 649509
+        },
+        {
+          "name": "short_comic_page_06.png",
+          "bytes": 3481012,
+          "transferBytes": 3481312
+        },
+        {
+          "name": "short_comic_page_03.png",
+          "bytes": 3759343,
+          "transferBytes": 3759643
+        },
+        {
+          "name": "onchan_illustration_base_approved.png",
+          "bytes": 3713728,
+          "transferBytes": 3714028
+        },
+        {
+          "name": "short_comic_page_02.png",
+          "bytes": 1639806,
+          "transferBytes": 1640106
+        },
+        {
+          "name": "short_comic_page_04.png",
+          "bytes": 2739966,
+          "transferBytes": 2740266
+        },
+        {
+          "name": "short_comic_page_05.png",
+          "bytes": 3046249,
+          "transferBytes": 3046549
+        },
+        {
+          "name": "short_comic_page_07.png",
+          "bytes": 2641558,
+          "transferBytes": 2641858
+        }
+      ],
+      "webp_resources": [
+        {
+          "name": "onchan_hero_approved.webp",
+          "bytes": 358086,
+          "transferBytes": 358386
+        },
+        {
+          "name": "storybook_cover_visual.webp",
+          "bytes": 675066,
+          "transferBytes": 675366
+        },
+        {
+          "name": "storybook_spread_visual.webp",
+          "bytes": 481772,
+          "transferBytes": 482072
+        },
+        {
+          "name": "four_panel_01.webp",
+          "bytes": 527300,
+          "transferBytes": 527600
+        },
+        {
+          "name": "four_panel_02.webp",
+          "bytes": 428090,
+          "transferBytes": 428390
+        },
+        {
+          "name": "four_panel_03.webp",
+          "bytes": 438028,
+          "transferBytes": 438328
+        },
+        {
+          "name": "four_panel_04.webp",
+          "bytes": 463612,
+          "transferBytes": 463912
+        },
+        {
+          "name": "short_comic_page_01.webp",
+          "bytes": 660840,
+          "transferBytes": 661140
+        },
+        {
+          "name": "short_comic_page_03.webp",
+          "bytes": 661730,
+          "transferBytes": 662030
+        },
+        {
+          "name": "short_comic_page_06.webp",
+          "bytes": 660466,
+          "transferBytes": 660766
+        },
+        {
+          "name": "short_comic_page_08.webp",
+          "bytes": 146544,
+          "transferBytes": 146844
+        },
+        {
+          "name": "onchan_illustration_base_approved.webp",
+          "bytes": 550564,
+          "transferBytes": 550864
+        },
+        {
+          "name": "short_comic_page_02.webp",
+          "bytes": 295556,
+          "transferBytes": 295856
+        },
+        {
+          "name": "short_comic_page_04.webp",
+          "bytes": 467342,
+          "transferBytes": 467642
+        },
+        {
+          "name": "short_comic_page_05.webp",
+          "bytes": 534254,
+          "transferBytes": 534554
+        },
+        {
+          "name": "short_comic_page_07.webp",
+          "bytes": 529722,
+          "transferBytes": 530022
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "phase": "initial",
+      "images": 3,
+      "png_bytes": 7697708,
+      "webp_bytes": 1514924,
+      "png_resources": [
+        {
+          "name": "onchan_hero_approved.png",
+          "bytes": 2124735,
+          "transferBytes": 2125035
+        },
+        {
+          "name": "storybook_cover_visual.png",
+          "bytes": 3032576,
+          "transferBytes": 3032876
+        },
+        {
+          "name": "storybook_spread_visual.png",
+          "bytes": 2540397,
+          "transferBytes": 2540697
+        }
+      ],
+      "webp_resources": [
+        {
+          "name": "onchan_hero_approved.webp",
+          "bytes": 358086,
+          "transferBytes": 358386
+        },
+        {
+          "name": "storybook_cover_visual.webp",
+          "bytes": 675066,
+          "transferBytes": 675366
+        },
+        {
+          "name": "storybook_spread_visual.webp",
+          "bytes": 481772,
+          "transferBytes": 482072
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "phase": "reading",
+      "images": 12,
+      "png_bytes": 32922773,
+      "webp_bytes": 6052098,
+      "png_resources": [
+        {
+          "name": "onchan_hero_approved.png",
+          "bytes": 2124735,
+          "transferBytes": 2125035
+        },
+        {
+          "name": "storybook_cover_visual.png",
+          "bytes": 3032576,
+          "transferBytes": 3032876
+        },
+        {
+          "name": "storybook_spread_visual.png",
+          "bytes": 2540397,
+          "transferBytes": 2540697
+        },
+        {
+          "name": "four_panel_01.png",
+          "bytes": 2688567,
+          "transferBytes": 2688867
+        },
+        {
+          "name": "four_panel_02.png",
+          "bytes": 2471241,
+          "transferBytes": 2471541
+        },
+        {
+          "name": "four_panel_03.png",
+          "bytes": 2448993,
+          "transferBytes": 2449293
+        },
+        {
+          "name": "four_panel_04.png",
+          "bytes": 2547850,
+          "transferBytes": 2548150
+        },
+        {
+          "name": "short_comic_page_01.png",
+          "bytes": 3465122,
+          "transferBytes": 3465422
+        },
+        {
+          "name": "short_comic_page_03.png",
+          "bytes": 3759343,
+          "transferBytes": 3759643
+        },
+        {
+          "name": "short_comic_page_08.png",
+          "bytes": 649209,
+          "transferBytes": 649509
+        },
+        {
+          "name": "short_comic_page_06.png",
+          "bytes": 3481012,
+          "transferBytes": 3481312
+        },
+        {
+          "name": "onchan_illustration_base_approved.png",
+          "bytes": 3713728,
+          "transferBytes": 3714028
+        }
+      ],
+      "webp_resources": [
+        {
+          "name": "onchan_hero_approved.webp",
+          "bytes": 358086,
+          "transferBytes": 358386
+        },
+        {
+          "name": "storybook_cover_visual.webp",
+          "bytes": 675066,
+          "transferBytes": 675366
+        },
+        {
+          "name": "storybook_spread_visual.webp",
+          "bytes": 481772,
+          "transferBytes": 482072
+        },
+        {
+          "name": "four_panel_01.webp",
+          "bytes": 527300,
+          "transferBytes": 527600
+        },
+        {
+          "name": "four_panel_02.webp",
+          "bytes": 428090,
+          "transferBytes": 428390
+        },
+        {
+          "name": "four_panel_03.webp",
+          "bytes": 438028,
+          "transferBytes": 438328
+        },
+        {
+          "name": "four_panel_04.webp",
+          "bytes": 463612,
+          "transferBytes": 463912
+        },
+        {
+          "name": "short_comic_page_01.webp",
+          "bytes": 660840,
+          "transferBytes": 661140
+        },
+        {
+          "name": "short_comic_page_06.webp",
+          "bytes": 660466,
+          "transferBytes": 660766
+        },
+        {
+          "name": "short_comic_page_08.webp",
+          "bytes": 146544,
+          "transferBytes": 146844
+        },
+        {
+          "name": "short_comic_page_03.webp",
+          "bytes": 661730,
+          "transferBytes": 662030
+        },
+        {
+          "name": "onchan_illustration_base_approved.webp",
+          "bytes": 550564,
+          "transferBytes": 550864
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "phase": "full",
+      "images": 16,
+      "png_bytes": 42990352,
+      "webp_bytes": 7878972,
+      "png_resources": [
+        {
+          "name": "onchan_hero_approved.png",
+          "bytes": 2124735,
+          "transferBytes": 2125035
+        },
+        {
+          "name": "storybook_cover_visual.png",
+          "bytes": 3032576,
+          "transferBytes": 3032876
+        },
+        {
+          "name": "storybook_spread_visual.png",
+          "bytes": 2540397,
+          "transferBytes": 2540697
+        },
+        {
+          "name": "four_panel_01.png",
+          "bytes": 2688567,
+          "transferBytes": 2688867
+        },
+        {
+          "name": "four_panel_02.png",
+          "bytes": 2471241,
+          "transferBytes": 2471541
+        },
+        {
+          "name": "four_panel_03.png",
+          "bytes": 2448993,
+          "transferBytes": 2449293
+        },
+        {
+          "name": "four_panel_04.png",
+          "bytes": 2547850,
+          "transferBytes": 2548150
+        },
+        {
+          "name": "short_comic_page_01.png",
+          "bytes": 3465122,
+          "transferBytes": 3465422
+        },
+        {
+          "name": "short_comic_page_03.png",
+          "bytes": 3759343,
+          "transferBytes": 3759643
+        },
+        {
+          "name": "short_comic_page_08.png",
+          "bytes": 649209,
+          "transferBytes": 649509
+        },
+        {
+          "name": "short_comic_page_06.png",
+          "bytes": 3481012,
+          "transferBytes": 3481312
+        },
+        {
+          "name": "onchan_illustration_base_approved.png",
+          "bytes": 3713728,
+          "transferBytes": 3714028
+        },
+        {
+          "name": "short_comic_page_02.png",
+          "bytes": 1639806,
+          "transferBytes": 1640106
+        },
+        {
+          "name": "short_comic_page_04.png",
+          "bytes": 2739966,
+          "transferBytes": 2740266
+        },
+        {
+          "name": "short_comic_page_05.png",
+          "bytes": 3046249,
+          "transferBytes": 3046549
+        },
+        {
+          "name": "short_comic_page_07.png",
+          "bytes": 2641558,
+          "transferBytes": 2641858
+        }
+      ],
+      "webp_resources": [
+        {
+          "name": "onchan_hero_approved.webp",
+          "bytes": 358086,
+          "transferBytes": 358386
+        },
+        {
+          "name": "storybook_cover_visual.webp",
+          "bytes": 675066,
+          "transferBytes": 675366
+        },
+        {
+          "name": "storybook_spread_visual.webp",
+          "bytes": 481772,
+          "transferBytes": 482072
+        },
+        {
+          "name": "four_panel_01.webp",
+          "bytes": 527300,
+          "transferBytes": 527600
+        },
+        {
+          "name": "four_panel_02.webp",
+          "bytes": 428090,
+          "transferBytes": 428390
+        },
+        {
+          "name": "four_panel_03.webp",
+          "bytes": 438028,
+          "transferBytes": 438328
+        },
+        {
+          "name": "four_panel_04.webp",
+          "bytes": 463612,
+          "transferBytes": 463912
+        },
+        {
+          "name": "short_comic_page_01.webp",
+          "bytes": 660840,
+          "transferBytes": 661140
+        },
+        {
+          "name": "short_comic_page_06.webp",
+          "bytes": 660466,
+          "transferBytes": 660766
+        },
+        {
+          "name": "short_comic_page_08.webp",
+          "bytes": 146544,
+          "transferBytes": 146844
+        },
+        {
+          "name": "short_comic_page_03.webp",
+          "bytes": 661730,
+          "transferBytes": 662030
+        },
+        {
+          "name": "onchan_illustration_base_approved.webp",
+          "bytes": 550564,
+          "transferBytes": 550864
+        },
+        {
+          "name": "short_comic_page_02.webp",
+          "bytes": 295556,
+          "transferBytes": 295856
+        },
+        {
+          "name": "short_comic_page_04.webp",
+          "bytes": 467342,
+          "transferBytes": 467642
+        },
+        {
+          "name": "short_comic_page_05.webp",
+          "bytes": 534254,
+          "transferBytes": 534554
+        },
+        {
+          "name": "short_comic_page_07.webp",
+          "bytes": 529722,
+          "transferBytes": 530022
+        }
+      ]
+    }
+  ],
+  "errors": []
+}
